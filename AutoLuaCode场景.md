@@ -1,0 +1,1 @@
+AutoLuaCode场景可以测试对UI的GameObject右键 XUI可视化Lua代码生成器 功能
